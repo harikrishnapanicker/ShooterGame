@@ -53,9 +53,11 @@ The player controls a **shooter plane in the sky** and must survive by destroyin
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cfd3da11-c300-47f2-84a2-e61cf361a883" width="250" />
   <img src="https://github.com/user-attachments/assets/6565c35d-7407-4b56-a7da-f68cf57bf1ba" width="250" />
+</p>
+<p align="center">
   <img src="https://github.com/user-attachments/assets/72f39839-934c-4780-b8b0-c1c7aee73efc" width="250" />
   <img src="https://github.com/user-attachments/assets/779999fa-0259-4c9a-8789-7134d3d91a09" width="250" />
-</p>  
+</p>
 
 ---
 
